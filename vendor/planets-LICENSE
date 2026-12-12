@@ -1,0 +1,17 @@
+Planetary maps and rendered flyby stills. Source maps from CelestiaContent:
+https://github.com/CelestiaProject/CelestiaContent/tree/master/textures/hires
+The flybys project the maps onto lit spheres and add procedural rings to Saturn.
+
+Jupiter and Saturn maps are CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+jupiter.jpg
+SPDX-FileCopyrightText: 2018 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA / JPL-Caltech / SSI / Southwest Research Institute / Malin Space Science Systems / Italian Space Agency (ASI) / Italian National Institute for Astrophysics (INAF) / JIRAM / Björn Jónsson
+
+SPDX-License-Identifier: CC-BY-3.0
+saturn.jpg
+SPDX-FileCopyrightText: 2019 Askaniy Anpilogov
+SPDX-FileCopyrightText: NASA/JPL-Caltech/Björn Jónsson
+
+SPDX-License-Identifier: CC-BY-3.0
+Mars is based on USGS Viking and Surveyor data with color from NASA Photojournal.
+https://github.com/CelestiaProject/CelestiaContent/blob/master/README
